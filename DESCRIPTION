@@ -15,8 +15,9 @@ Description: Generate HTML or PDF reports to explore a set of regions such as
     DESeq2 or edgeR results.
 License: Artistic-2.0
 LazyData: true
-URL: https://github.com/leekgroup/regionReport
-BugReports: https://support.bioconductor.org/t/regionReport/
+URL: https://github.com/leekgroup/regionReport,
+    https://leekgroup.github.io/regionReport/
+BugReports: https://support.bioconductor.org/tag/regionReport
 VignetteBuilder: knitr
 biocViews: DifferentialExpression, Sequencing, RNASeq, Software, Visualization,
     Transcription, Coverage, ReportWriting, DifferentialMethylation,
